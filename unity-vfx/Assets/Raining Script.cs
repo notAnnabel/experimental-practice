@@ -5,7 +5,7 @@ public class RainingScript : MonoBehaviour
 {
     [SerializeField] private Material cloudMaterial;
 
-    [SerializeField] private VisualEffect rainingVisualEffect;
+    [SerializeField] private VisualEffect cloudVisualEffect;
 
     bool activated = false;
     private float rainingCounter = 0;
@@ -13,7 +13,10 @@ public class RainingScript : MonoBehaviour
     void Start()
     {
         cloudMaterial.SetFloat("_isRaining", 0);
-        rainingVisualEffect.SetBool("RainOn", false);
+        cloudVisualEffect.SetBool("RainOn", false);
+        cloudVisualEffect.SetBool("LightningOn", false);
+        cloudVisualEffect.SetBool("RainbowOn", true);
+
     }
 
     void Update()
@@ -37,13 +40,17 @@ public class RainingScript : MonoBehaviour
 
         if (cloudMaterial.GetFloat("_isRaining") >=1)
         {
-            rainingVisualEffect.SetBool("RainOn", true);
+            cloudVisualEffect.SetBool("RainOn", true);
+            cloudVisualEffect.SetBool("LightningOn", true);
+            cloudVisualEffect.SetBool("RainbowOn", false);
             Debug.Log("raining going");
         }
         else if (cloudMaterial.GetFloat("_isRaining") <= 0)
         {
-            rainingVisualEffect.SetBool("RainOn", false);
-            Debug.Log("not raining going");
+            cloudVisualEffect.SetBool("RainOn", false);
+            cloudVisualEffect.SetBool("LightningOn", false);
+            cloudVisualEffect.SetBool("RainbowOn", true);
+            Debug.Log ("not raining going");
         }
 
     }

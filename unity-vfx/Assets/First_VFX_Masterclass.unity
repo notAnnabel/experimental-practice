@@ -10116,7 +10116,7 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: b739a3f02ff77bf48b7636e64c3e3b4c, type: 2}
+  - {fileID: 2100000, guid: 5ab3a026269f90e46b5e4a106268112f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11624,7 +11624,7 @@ ParticleSystem:
     uvChannelMask: -1
     rowMode: 1
     sprites:
-    - sprite: {fileID: 21300000, guid: 889127237cc44c64da26111bbc0f9f59, type: 3}
+    - sprite: {fileID: 21300000, guid: 700c32e118e5cd04e834f004895b16ea, type: 3}
     flipU: 0
     flipV: 0
   VelocityModule:
