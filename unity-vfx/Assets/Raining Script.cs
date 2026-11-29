@@ -16,36 +16,33 @@ public class RainingScript : MonoBehaviour
         cloudVisualEffect.SetBool("RainOn", false);
         cloudVisualEffect.SetBool("LightningOn", false);
         cloudVisualEffect.SetBool("RainbowOn", true);
-
     }
 
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.R))
         {
-            activated = !activated;
+            activated = !activated; // swap the state when space bar is pressed.
         }
 
         if (activated && cloudMaterial.GetFloat("_isRaining") < 1)
         {
             cloudMaterial.SetFloat("_isRaining", Mathf.Clamp(rainingCounter += Time.deltaTime,0,1));
-            Debug.Log("raining");
         }
         else if (!activated && cloudMaterial.GetFloat("_isRaining") > 0)
         {
             cloudMaterial.SetFloat("_isRaining", Mathf.Clamp(rainingCounter -= Time.deltaTime,0,1));
-            Debug.Log("not raining");
         }
 
 
-        if (cloudMaterial.GetFloat("_isRaining") >=1)
+        if (cloudMaterial.GetFloat("_isRaining") >=1) // if fully raining, enable rain and lightning + disable rainbow
         {
             cloudVisualEffect.SetBool("RainOn", true);
             cloudVisualEffect.SetBool("LightningOn", true);
             cloudVisualEffect.SetBool("RainbowOn", false);
             Debug.Log("raining going");
         }
-        else if (cloudMaterial.GetFloat("_isRaining") <= 0)
+        else if (cloudMaterial.GetFloat("_isRaining") <= 0) // if fully (not) raining, enable rainbow + disable rain and lightning
         {
             cloudVisualEffect.SetBool("RainOn", false);
             cloudVisualEffect.SetBool("LightningOn", false);

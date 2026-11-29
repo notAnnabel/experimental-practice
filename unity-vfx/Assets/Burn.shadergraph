@@ -98,7 +98,11 @@
         }
     ],
     "m_GroupDatas": [],
-    "m_StickyNoteDatas": [],
+    "m_StickyNoteDatas": [
+        {
+            "m_Id": "1411a1472d46425f9fc96efbae8efefb"
+        }
+    ],
     "m_Edges": [
         {
             "m_OutputSlot": {
@@ -478,6 +482,26 @@
         "w": 0.0
     },
     "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
+    "m_ObjectId": "1411a1472d46425f9fc96efbae8efefb",
+    "m_Title": "",
+    "m_Content": "Burning is a bool value that works as an interpolation value between A (0=no lava) to B (1=lava). Lerp here works as a boolean conditional effectively",
+    "m_TextSize": 0,
+    "m_Theme": 0,
+    "m_Position": {
+        "serializedVersion": "2",
+        "x": -62.0,
+        "y": 425.0,
+        "width": 200.0,
+        "height": 104.98956298828125
+    },
+    "m_Group": {
+        "m_Id": ""
+    }
 }
 
 {
@@ -1939,10 +1963,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -736.0000610351563,
-            "y": 233.0000457763672,
-            "width": 208.0,
-            "height": 302.0
+            "x": -674.0,
+            "y": 230.00003051757813,
+            "width": 130.00006103515626,
+            "height": 118.0
         }
     },
     "m_Slots": [
@@ -1962,7 +1986,7 @@
         "x"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -2466,10 +2490,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1024.0001220703125,
-            "y": 470.0000305175781,
-            "width": 208.00006103515626,
-            "height": 360.0000305175781
+            "x": -1067.0001220703125,
+            "y": 476.0000305175781,
+            "width": 208.0001220703125,
+            "height": 360.0000915527344
         }
     },
     "m_Slots": [

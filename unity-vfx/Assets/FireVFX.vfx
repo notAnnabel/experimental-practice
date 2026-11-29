@@ -36,9 +36,9 @@ MonoBehaviour:
   - title: Embers
     position:
       serializedVersion: 2
-      x: 1682
+      x: 1479
       y: -1439
-      width: 474
+      width: 677
       height: 2198
     contents:
     - model: {fileID: 8926484042661614884}
@@ -56,12 +56,15 @@ MonoBehaviour:
     - model: {fileID: 8926484042661614969}
       id: 0
       isStickyNote: 0
+    - model: {fileID: 0}
+      id: 1
+      isStickyNote: 1
   - title: Smoke
     position:
       serializedVersion: 2
-      x: 2449
+      x: 2234
       y: -1422
-      width: 474
+      width: 689
       height: 1989
     contents:
     - model: {fileID: 8926484042661614971}
@@ -79,7 +82,32 @@ MonoBehaviour:
     - model: {fileID: 8926484042661615038}
       id: 0
       isStickyNote: 0
-  stickyNoteInfos: []
+    - model: {fileID: 0}
+      id: 0
+      isStickyNote: 1
+  stickyNoteInfos:
+  - title: uses simple trail VFX graph template
+    position:
+      serializedVersion: 2
+      x: 2259
+      y: 197
+      width: 202
+      height: 100
+    contents: 
+    theme: Classic
+    textSize: Small
+    colorTheme: 1
+  - title: simple burst
+    position:
+      serializedVersion: 2
+      x: 1535
+      y: 588
+      width: 135
+      height: 100
+    contents: 
+    theme: Classic
+    textSize: Small
+    colorTheme: 1
   categories: []
   uiBounds:
     serializedVersion: 2
@@ -123,8 +151,8 @@ MonoBehaviour:
   m_UIInfos: {fileID: 114340500867371532}
   m_CustomAttributes: []
   m_ParameterInfo:
-  - name: Enable
-    path: Enable
+  - name: Fire Active
+    path: Fire Active
     tooltip: 
     space: -1
     spaceable: 0
@@ -139,8 +167,8 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
-  - name: Enable 1
-    path: Enable 1
+  - name: Embers Active
+    path: Embers Active
     tooltip: 
     space: -1
     spaceable: 0
@@ -3472,7 +3500,7 @@ MonoBehaviour:
   m_InputSlots: []
   m_OutputSlots:
   - {fileID: 8926484042661614881}
-  m_ExposedName: Enable
+  m_ExposedName: Fire Active
   m_Exposed: 1
   m_Order: 0
   m_Category: 
@@ -5446,7 +5474,7 @@ MonoBehaviour:
   m_Children:
   - {fileID: 8926484042661614943}
   m_UIPosition: {x: 0, y: 0}
-  m_UICollapsed: 1
+  m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_MasterSlot: {fileID: 8926484042661614942}
   m_MasterData:
@@ -5483,7 +5511,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614945}
   - {fileID: 8926484042661614946}
   m_UIPosition: {x: 0, y: 0}
-  m_UICollapsed: 1
+  m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_MasterSlot: {fileID: 8926484042661614942}
   m_MasterData:
@@ -6125,7 +6153,7 @@ MonoBehaviour:
   m_InputSlots: []
   m_OutputSlots:
   - {fileID: 8926484042661614970}
-  m_ExposedName: Enable 1
+  m_ExposedName: Embers Active
   m_Exposed: 1
   m_Order: 1
   m_Category: 
