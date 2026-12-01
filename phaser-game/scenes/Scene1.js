@@ -168,9 +168,6 @@ class Scene1 extends Phaser.Scene {
             this.player.play("run", true)
             this.player.setFlipX(true);
 
-            // if (this.keyPowerup === down && this.powerOn === true){
-
-            // }
         }
         else if (this.cursors.right.isDown || this.keysWASD.D.isDown) {
             this.player.body.setVelocityX(128 * 3)
@@ -201,7 +198,8 @@ class Scene1 extends Phaser.Scene {
                         (this.rainbowIndex + 1) % this.rainbowColours.length; 
                 }, callbackScope: this, loop: true
             }) 
-        }
+        } // set up a rainbow colour tint for the player when they win
+        // modulo operator loops the colours with its calculation
 
         this.scoreText.setPosition(this.cameras.main.scrollX + 20, this.cameras.main.scrollY + 20)
 
@@ -248,9 +246,6 @@ class Scene1 extends Phaser.Scene {
             if (!this.win) {
                 player.clearTint();
             }
-
-
-            //player.clearTint();
             player.body.setGravityY(0);
             this.powerUpTimer = null;
         }, [], this);

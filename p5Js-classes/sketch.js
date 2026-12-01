@@ -1,7 +1,7 @@
 // shape + button global variables
 let allShapes = [];
 let buttons = [];
-let labels = ["Circles", "Square", "Triangles", "Filter", "Reset"];
+let labels = ["Circles", "Square", "Triangles", "Filter", "Reset"]; // labels for each button
 let currentShape = "Circles"; //currently selected button
 let prevMouseX, prevMouseY;
 

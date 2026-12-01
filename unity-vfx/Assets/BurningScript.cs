@@ -7,10 +7,10 @@ public class BurningScript : MonoBehaviour
     [SerializeField] private Material burningMaterial;
 
     [SerializeField] private VisualEffect burningVisualEffect;
-     //variable of our visual effect
+     //variable of the visual effect
 
 
-    bool activated = false; // begins extinguished.
+    bool activated = false; // block begins extinguished.
     private float burningCounter = 0;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

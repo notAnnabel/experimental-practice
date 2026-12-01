@@ -8,7 +8,6 @@ class SoundButton {
         this.y = y;
         this.colour = colour;
         this.label = label;
-        // this.delayFilterDraw = 0;
     }
 
 
@@ -22,21 +21,11 @@ class SoundButton {
             return false;
         }
     }    
-    
-    buttonReleased() { }
-        
-    update() { 
-        
-    }     
-    
+      
 
     draw() {
-            
             fill(this.colour);
-            //noStroke();
             rect(this.x, this.y, SoundButton.buttonWidth, SoundButton.buttonHeight);
-            
-
             // write labels on the buttons
             textSize(50)
             fill("Black")
