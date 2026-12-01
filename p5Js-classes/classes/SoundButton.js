@@ -21,6 +21,10 @@ class SoundButton {
             return false;
         }
     }    
+
+    update(){
+        
+    }
       
 
     draw() {
