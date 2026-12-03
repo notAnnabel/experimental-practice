@@ -40,21 +40,14 @@ function mouseClicked(event) {
       // the mouse has clicked in one of the buttons
       if (buttons[i].label === "Filter") {
         for (let j = 0; j < allShapes.length; j++) {
-
-          console.log("Before:", allShapes[j].fillColour);
-
           let r = red(allShapes[j].fillColour);
           let g = green(allShapes[j].fillColour);
           let b = blue(allShapes[j].fillColour);
 
           allShapes[j].changeColour(r, g, b);
-
-          console.log("after", allShapes[j].fillColour)
-
         }
 
         //filter(INVERT);
-        console.log("filter applied");
       } else if (buttons[i].label === "Reset") {
         window.location.reload();
       } else {
